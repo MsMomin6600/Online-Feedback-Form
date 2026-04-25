@@ -1,0 +1,106 @@
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== HEADING ===== */
+h2 {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 95%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== HEADERS ===== */
+th {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* ===== SUB HEADER ===== */
+.subhead th {
+    background: #34495e;
+}
+
+/* ===== CELLS ===== */
+td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* ===== ROW STRIPES ===== */
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* ===== HOVER EFFECT ===== */
+tr:hover {
+    background: #e6f0ff;
+    transition: 0.3s;
+}
+
+/* ===== HIGHLIGHT BEST ===== */
+.high {
+    background: #c8f7c5 !important;
+    font-weight: bold;
+}
+
+/* ===== HIGHLIGHT LOW ===== */
+.low {
+    background: #f7c5c5 !important;
+    font-weight: bold;
+}
+
+/* ===== BUTTON ===== */
+button, a {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+button:hover, a:hover {
+    background: #5a67d8;
+}
+
+/* ===== BOX (FOR FORMS / CARDS) ===== */
+.box, .container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: fit-content;
+    margin: 30px auto;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+}
